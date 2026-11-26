@@ -1,16 +1,30 @@
 # Sous-Chef Ratchet — Project Website
 
-A simple static website for the Human-Computer Interaction project at NOVA FCT (2026/27).
+A simple static website for demonstrating the Human-Computer Interaction project stages at NOVA FCT (2026/27).
 
-## Current content
+## Project Goal
 
-- Stage 1 is available as `IPM-Report-1.pdf` for viewing and download.
-- Team information matches the report. Bruno Miguel's student number remains marked as `TODO` because it is also missing from the submitted PDF. Teresa Romão is the professor.
+The goal of the project is to design and evaluate a mobile kitchen assistant that
+supports users throughout the process from managing their available food to
+preparing a meal.
 
-## Local preview
+Our solution would allow users to maintain a kitchen inventory, discover recipes
+according to the ingredients they already have, identify missing or products about
+to expire, and transfer missing ingredients directly to a shopping list.
 
-Open `index.html` directly, or serve the folder with any local static-file server.
+During meal preparation, the application provides a dedicated cooking mode with
+simplified step by step instructions accompanied by a video demonstration,
+adaptable controls, timers and optional voice interaction, reducing the need to
+touch the device while cooking.
 
-## GitHub Pages
+## Prototype URL
 
-Publish the repository from the `main` branch and root directory in **Settings → Pages**.
+Our prototype is accessible in a different URL: https://ipm-group-2.github.io/kitchen-assistant-prototype/
+
+It is also on a different Github repository: https://github.com/ipm-group-2/kitchen-assistant
+
+## View the site
+
+Simply access this link: https://ipm-group-2.github.io/kitchen-assistant/
+
+You may also download the project and open `index.html` directly.
